@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR System</title>
+</head>
+
+<body>
+
+  <h1>Human Resources System</h1>
+
+  <section>
+    <h2>Register Candidate</h2>
+
+    <label>Name:</label><br>
+    <input type="text" id="candidateName"><br><br>
+
+    <label>Email:</label><br>
+    <input type="text" id="candidateEmail"><br><br>
+
+    <button id="postCandidateBtn">Register</button>
+
+    <p id="candidateResult"></p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Apply to Job</h2>
+
+    <label>Candidate ID:</label><br>
+    <input type="number" id="candidateId"><br><br>
+
+    <label>Job ID:</label><br>
+    <input type="number" id="jobId"><br><br>
+
+    <button id="postApplicationBtn">Apply</button>
+
+    <p id="applicationResult"></p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Check Application Status</h2>
+
+    <label>Application ID:</label><br>
+    <input type="number" id="applicationId"><br><br>
+
+    <button id="getApplicationBtn">Check</button>
+
+    <ul id="applicationResultList"></ul>
+  </section>
+
+  <script src="./js/sql.js"></script>
+
+</body>
+</html>
